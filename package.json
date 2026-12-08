@@ -1,7 +1,7 @@
 {
   "name": "agentshield-defense",
   "displayName": "AgentShield — AI Agent Security & Sandbox",
-  "description": "Zero-leak secret defense, kernel sandboxing, real-time status bar guardrails, and DBShield mutation approvals for Claude Code, Cursor, Windsurf, and Copilot.",
+  "description": "Zero-leak secret redaction, kernel sandbox & SQL guardrails for Claude Code, Cursor & Copilot.",
   "version": "0.2.2",
   "publisher": "ritualdev-lab",
   "author": {
@@ -25,12 +25,18 @@
   "keywords": [
     "agentshield",
     "ai-security",
+    "ai-agent-security",
     "cursor",
     "windsurf",
+    "claude-code",
+    "copilot",
     "sandbox",
     "secret-detection",
-    "claude-code",
-    "zero-leak"
+    "zero-leak",
+    "dbshield",
+    "mcp",
+    "dlp",
+    "guardrails"
   ],
   "icon": "media/icon.png",
   "engines": {
