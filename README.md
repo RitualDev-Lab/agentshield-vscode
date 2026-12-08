@@ -46,6 +46,20 @@
 
 ---
 
+## ⚙️ Configuration
+
+Toggle real-time scanning, status bar telemetry, or DBShield strict tier in VS Code / Cursor settings (`agentshield.*`).
+
+## ⚖️ Comparison with Alternatives
+
+| Capability | `agentshield-defense` | Regex-Only Secret Scanners | Manual `.env` Checks |
+| :--- | :---: | :---: | :---: |
+| **OS sandbox profile + status bar live alerts** | ✅ Built-in | ❌ None | ❌ None |
+| **DBShield query approval sidebar** | ✅ Built-in | ❌ None | ❌ None |
+| **Zero external LLM / cloud calls** | ✅ 100% local | ✅ Local | ✅ Manual |
+
+---
+
 ## 📄 License
 
 MIT © [RitualDev Studio](https://ritualdev.in)
