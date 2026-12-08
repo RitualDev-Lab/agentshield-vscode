@@ -9,6 +9,15 @@
 
 ![AgentShield Defense IDE Demo](media/demo.gif)
 
+### Hard Benchmarks: Before vs After
+
+| In-Editor Security Check | Stock VS Code / Cursor / Windsurf | With `AgentShield Extension` | Measured Benefit |
+| :--- | :---: | :---: | :---: |
+| **Unmasked `.env` / AWS / OpenAI keys in files** | Plaintext committed or sent to chat | **Real-time squiggles + 1-click Redact** | **Immediate pre-save protection** |
+| **Agent SQL mutations (`DROP` / `DELETE`)** | Runs silently in terminal | **DBShield Activity Bar approval drawer** | **1-click human approve / reject** |
+| **MCP tool schema bloat & poisoning** | Uninspected huge schemas | **SkillPrism JIT compactor status (`Guard` bar)** | **Lower token burn & safer tools** |
+
+
 ---
 
 ## ⚡ Features
