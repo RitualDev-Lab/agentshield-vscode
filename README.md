@@ -5,7 +5,27 @@
 [![Trust Center](https://img.shields.io/badge/Trust-SIG%20Lite%20%2F%20SOC%202-00F59B?style=for-the-badge)](https://ritualdev.in/trust)
 [![Playground](https://img.shields.io/badge/Playground-Live%20Demo-00D4FF?style=for-the-badge)](https://ritualdev.in/playground)
 
-> **Canonical RitualDev-Lab IDE Extension**: Unified zero-leak secret defense (**AgentShield**), SQL mutation approval drawer (**DBShield**), and MCP context compactor status (**SkillPrism**) for VS Code, Cursor, Windsurf, GitHub Copilot, and Claude Code.
+> **Canonical RitualDev-Lab IDE Extension**: Secret scanning, surrogate redaction (**AgentShield**), SQL mutation approval drawer (**DBShield**), and MCP context compactor status (**SkillPrism**) for VS Code, Cursor, Windsurf, GitHub Copilot, and Claude Code.
+
+- **Supported Platforms & Runtimes:** VS Code `^1.85.0`, Cursor, Windsurf, and VSCodium on macOS, Linux, and Windows (`Node.js >= 20` for bundled CLI checks).
+- **Install / Run Options:** Install via [Open VSX](https://open-vsx.org/extension/ritualdev-lab/agentshield-defense) (`code --install-extension ritualdev-lab.agentshield-defense`) or run the bundled CLI without installing:
+
+```bash
+# Quick CLI scan without extension install:
+npx -y @ritualdev-lab/agentshield scan .
+# Expected output:
+# [PASS] 0 exposed secrets detected across workspace
+```
+
+**Minimal Settings Config (`settings.json`):**
+
+```json
+{
+  "agentshield.scanOnSave": true,
+  "agentshield.dbshield.safetyTier": "BALANCED",
+  "agentshield.airGapped": true
+}
+```
 
 ![AgentShield Defense IDE Demo](media/demo.gif)
 
