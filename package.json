@@ -1,7 +1,7 @@
 {
   "name": "agentshield-defense",
   "displayName": "AgentShield — AI Agent Security & Sandbox",
-  "description": "Zero-leak secret redaction, kernel sandbox & SQL guardrails for Claude Code, Cursor & Copilot.",
+  "description": "Inline secret redaction, command sandbox & SQL guardrails for Claude Code, Cursor & Copilot.",
   "version": "0.2.2",
   "publisher": "ritualdev-lab",
   "author": {
@@ -24,7 +24,6 @@
   ],
   "keywords": [
     "agentshield",
-    "ai-security",
     "ai-agent-security",
     "cursor",
     "windsurf",
@@ -32,7 +31,7 @@
     "copilot",
     "sandbox",
     "secret-detection",
-    "zero-leak",
+    "secret-redaction",
     "dbshield",
     "mcp",
     "dlp",
