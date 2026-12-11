@@ -1,0 +1,31 @@
+name: Version sync
+# Fails if this extension's version drifts from the AgentShield core.
+# The core version is read from the published npm package so this works
+# without checking out sibling repos.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  version-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Compare against @ritualdev-lab/agentshield latest
+        run: |
+          CORE=$(npm view @ritualdev-lab/agentshield version 2>/dev/null || echo "")
+          EXT=$(node -p "require('./package.json').version")
+          if [ -z "$CORE" ]; then echo "core not on npm yet — skipping"; exit 0; fi
+          echo "core=$CORE extension=$EXT"
+          if [ "$CORE" != "$EXT" ]; then
+            echo "::error::agentshield-vscode@$EXT drifted from agentshield@$CORE — bump package.json version"
+            exit 1
+          fi

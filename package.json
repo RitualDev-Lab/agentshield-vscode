@@ -2,7 +2,7 @@
   "name": "agentshield-defense",
   "displayName": "AgentShield — AI Agent Security & Sandbox",
   "description": "Inline secret redaction, command sandbox & SQL guardrails for Claude Code, Cursor & Copilot.",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "publisher": "ritualdev-lab",
   "author": {
     "name": "RitualDev Studio",
